@@ -17,21 +17,19 @@
 <tr>
 <td valign="top" width="55%">
 
-### 👨‍💻 À propos de moi
+### À propos de moi
 
 Développeur full stack, je construis des applications web du **frontend soigné** au **backend robuste**.
 J'accorde autant d'importance au design qu'à la qualité du code.
 
-Actuellement étudiant à **HETIC** à Paris.
-
 </td>
 <td valign="top" width="45%">
 
-### 🎯 En ce moment
+### En ce moment
 
-- 🎓 Étudiant à **HETIC**
-- 🔍 Ouvert aux opportunités
-- 🛠️ En train de construire des projets perso
+- Étudiant à **HETIC**
+- Ouvert aux opportunités
+- En train de construire des projets perso
 
 </td>
 </tr>
