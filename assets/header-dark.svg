@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="230" viewBox="0 0 880 230">
+<style>
+  .n { font-family: Georgia, 'Times New Roman', 'Noto Serif', serif; font-size: 76px; fill: #e6edf3; letter-spacing: -2px; }
+  .i { font-style: italic; fill: #a5b4fc; }
+  .k { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; font-size: 13px; fill: #8b949e; letter-spacing: 3px; }
+  .r { stroke: #e6edf3; stroke-width: 1; stroke-dasharray: 880; animation: d 1.4s .2s cubic-bezier(.2,.7,.2,1) backwards; }
+  .f { }
+  @keyframes d { from { stroke-dashoffset: 880; } }
+  @keyframes f { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+</style>
+<text class="k" x="0" y="34">PARIS — DÉVELOPPEUR FULL-STACK — 2026</text>
+<g class="f"><text class="n" x="-4" y="128">Alexis <tspan class="i">Gontier</tspan></text></g>
+<line class="r" x1="0" y1="164" x2="880" y2="164"/>
+<text class="k f" x="0" y="200">BACHELOR 3ᵉ ANNÉE · HETIC</text>
+<text class="k f" x="880" y="200" text-anchor="end" style="fill:#a5b4fc">● OUVERT À UNE ALTERNANCE</text>
+</svg>
